@@ -1,0 +1,330 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>mivon_x · Digital Media Agency</title>
+<meta name="description" content="Photography, film, brand identity, web and marketing — mivon_x digital media agency, Ismailia, Egypt">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="mivon_x">
+<meta property="og:title" content="mivon_x · Digital Media Agency">
+<meta property="og:description" content="Photo · Film · Branding · Web — let’s build what’s next">
+<meta property="og:url" content="https://mivonx-linktree.netlify.app/">
+<meta property="og:image" content="https://mivonx-linktree.netlify.app/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B1238">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png">
+<link rel="artifact-thumbnail" href="og.jpg">
+<style>
+/* VOICE: premium creative studio, confident and quiet — the work speaks
+   IDEA: a director's monitor: dark room, moving footage, the brand lit in orchid
+   PICTURE: full-bleed looping film behind the logo, then a dense wall of real work
+   COLOUR and TYPE: brand palette (midnight navy, orchid, lilac); BBH Bogle + Geist + Readex Pro / Badeen
+   LAYOUT: hero film → quick links → work wall with filters → services → location → contact */
+@font-face{font-family:Bogle;src:url(fonts/BBHBogle-Regular.ttf);font-display:swap}
+@font-face{font-family:Geist;src:url(fonts/Geist-Light.ttf);font-weight:300;font-display:swap}
+@font-face{font-family:Geist;src:url(fonts/Geist-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Geist;src:url(fonts/Geist-Medium.ttf);font-weight:500;font-display:swap}
+@font-face{font-family:Geist;src:url(fonts/Geist-SemiBold.ttf);font-weight:600;font-display:swap}
+@font-face{font-family:Geist;src:url(fonts/Geist-Black.ttf);font-weight:900;font-display:swap}
+@font-face{font-family:Readex;src:url(fonts/ReadexPro-Medium.ttf);font-display:swap}
+@font-face{font-family:Badeen;src:url(fonts/badeen.ttf);font-display:swap}
+:root{color-scheme:dark;--bg:#0B1238;--ink:#fff;--mut:rgba(255,255,255,.66);--line:rgba(255,255,255,.12);--lil:#E3B6EC;--orc:#B278BB;--navy:#0F3473}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ar{direction:rtl;font-family:Readex,Geist,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+/* hero */
+.hero{position:relative;min-height:min(92svh,860px);padding-top:84px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,18,56,.55) 0%,rgba(11,18,56,.15) 30%,rgba(11,18,56,.75) 68%,#0B1238 100%),radial-gradient(ellipse at 50% 120%,rgba(178,120,187,.55),transparent 60%)}
+.bar{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:20px max(5vw,18px);font:500 12px Geist;letter-spacing:.28em;text-transform:uppercase}
+.bar span{display:flex;align-items:center;gap:10px}.mk{height:22px;width:auto}
+.live{display:inline-flex;align-items:center;gap:8px}.live i{width:7px;height:7px;border-radius:50%;background:#ff5b6e;box-shadow:0 0 0 0 rgba(255,91,110,.7);animation:pl 2s infinite}
+@keyframes pl{70%{box-shadow:0 0 0 8px rgba(255,91,110,0)}100%{box-shadow:0 0 0 0 rgba(255,91,110,0)}}
+.hin{padding-bottom:34px}
+.logo{width:min(560px,86vw);height:auto;display:block}
+h1{font:400 clamp(44px,10vw,104px)/.88 Bogle,Geist,sans-serif;text-transform:uppercase;margin:22px 0 0;letter-spacing:.005em;text-wrap:balance}
+.tag{margin:14px 0 0;color:var(--mut);font-size:clamp(15px,2vw,18px);max-width:560px}
+.tag.ar{font-size:clamp(16px,2.2vw,19px)}
+/* cta */
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.wa{display:flex;align-items:center;gap:14px;padding:14px 22px 14px 14px;border-radius:999px;background:#fff;color:#0B1238;text-decoration:none;font-weight:600;min-height:64px;box-shadow:0 18px 50px rgba(0,0,0,.35);transition:transform .2s}
+.wa:hover,.wa:focus-visible{transform:translateY(-2px);outline:2px solid var(--lil);outline-offset:3px}
+.wa .ic{width:44px;height:44px;border-radius:50%;background:#25D366;display:grid;place-items:center;flex:none}
+.wa b{display:block;font-size:17px;line-height:1.1}.wa small{display:block;font:600 15px Geist;color:#374585;letter-spacing:.02em;margin-top:3px;white-space:nowrap}
+.ghost{display:flex;align-items:center;gap:10px;padding:0 22px;min-height:64px;border-radius:999px;border:1px solid rgba(255,255,255,.35);text-decoration:none;font-weight:500;backdrop-filter:blur(10px);background:rgba(11,18,56,.25)}
+.ghost:hover,.ghost:focus-visible{border-color:var(--lil);outline:none}
+/* quick links */
+.links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:28px 0 0}
+.ln{display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:18px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.04);text-decoration:none;min-height:120px;transition:background .2s,border-color .2s,transform .2s}
+.ln:hover,.ln:focus-visible{background:rgba(255,255,255,.08);border-color:rgba(227,182,236,.5);transform:translateY(-2px);outline:none}
+.ln svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ln b{display:block;font-weight:600;font-size:16px}.ln small{color:var(--mut);font-size:13px}
+.ln .row{display:flex;justify-content:space-between;align-items:center}.ln .ar2{opacity:.5;transition:transform .2s}.ln:hover .ar2{transform:translateX(3px);opacity:1}
+@media(max-width:760px){.links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* sections */
+section{padding:clamp(56px,8vw,96px) 0 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+h2{font:400 clamp(40px,7vw,76px)/.9 Bogle,Geist,sans-serif;text-transform:uppercase;margin:0}
+.kick{font:500 13px Geist;letter-spacing:.24em;text-transform:uppercase;color:var(--lil);margin:0 0 12px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font:500 14px Geist;color:#fff;background:transparent;border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:#fff;color:#0B1238;border-color:#fff}
+.chip:focus-visible{outline:2px solid var(--lil);outline-offset:2px}
+.wall{columns:4 240px;column-gap:10px;margin-top:26px}
+@media(max-width:600px){.wall{columns:2;column-gap:8px}}
+.it{break-inside:avoid;margin:0 0 10px;position:relative;border-radius:14px;overflow:hidden;cursor:zoom-in;background:#14205A;display:block;width:100%;border:0;padding:0;text-align:left;color:#fff}
+@media(max-width:600px){.it{margin-bottom:8px;border-radius:10px}}
+.it img,.it video{width:100%;height:auto;display:block;transition:transform .5s}
+.it:hover img{transform:scale(1.04)}
+.it .cap{position:absolute;left:0;right:0;bottom:0;padding:30px 12px 10px;font:500 13px Geist;background:linear-gradient(0deg,rgba(11,18,56,.85),transparent);opacity:0;transition:opacity .25s}
+.it:hover .cap,.it:focus-visible .cap{opacity:1}
+.it:focus-visible{outline:2px solid var(--lil);outline-offset:2px}
+.it .play{position:absolute;inset:0;display:grid;place-items:center}
+.it .play span{width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.it .badge{position:absolute;top:10px;left:10px;font:600 11px Geist;letter-spacing:.18em;padding:6px 10px;border-radius:999px;background:rgba(11,18,56,.7);backdrop-filter:blur(6px)}
+.it[hidden]{display:none}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:28px}
+@media(max-width:760px){.svc{grid-template-columns:minmax(0,1fr)}}
+.sv{background:var(--bg);padding:26px 24px 28px}
+.sv h3{font:400 30px/1 Bogle,Geist;text-transform:uppercase;margin:0}
+.sv p{margin:10px 0 0;color:var(--mut);font-size:15px}
+.sv .a{font-family:Readex;direction:rtl;text-align:right;color:var(--lil);font-size:15px;margin-top:12px}
+/* location */
+.loc{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;margin-top:28px}
+@media(max-width:760px){.loc{grid-template-columns:minmax(0,1fr)}}
+.map{position:relative;border-radius:20px;overflow:hidden;min-height:300px;background:#0F1A4A;border:1px solid var(--line)}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:58%;top:46%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center}
+.pin b{background:#fff;color:#0B1238;font:600 13px Geist;padding:8px 12px;border-radius:10px;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.pin i{width:16px;height:16px;border-radius:50%;background:var(--orc);border:3px solid #fff;margin-top:8px;box-shadow:0 0 0 10px rgba(178,120,187,.25)}
+.lcard{border-radius:20px;border:1px solid var(--line);background:rgba(255,255,255,.04);padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.lcard h3{font:400 40px/.95 Bogle,Geist;text-transform:uppercase;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;background:#fff;color:#0B1238;text-decoration:none;font-weight:600}
+.btn:focus-visible{outline:2px solid var(--lil);outline-offset:3px}
+/* contact */
+.contact{margin-top:28px;border-radius:24px;overflow:hidden;position:relative;padding:clamp(28px,5vw,56px);background:linear-gradient(180deg,#0F3473 0%,#374585 30%,#605697 60%,#8967A9 85%,#B278BB 100%)}
+.contact h2{font-size:clamp(44px,9vw,110px)}
+.num{display:block;font:400 clamp(34px,7vw,72px)/1 Bogle,Geist;margin-top:22px;text-decoration:none;white-space:nowrap}
+.contact .ar{font-size:clamp(18px,2.6vw,24px);margin-top:16px}
+.contact .cta{margin-top:30px}
+footer{padding:46px 0 120px;color:var(--mut);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+/* floating */
+.float{position:fixed;right:16px;bottom:16px;z-index:20;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.4);transition:transform .2s}
+.float:hover{transform:scale(1.06)}.float:focus-visible{outline:3px solid #fff;outline-offset:3px}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(5,8,28,.94);display:none;align-items:center;justify-content:center;padding:60px 16px}
+.lb.on{display:flex}
+.lb figure{margin:0;max-width:min(1000px,100%);max-height:100%;display:flex;flex-direction:column;align-items:center}
+.lb img,.lb video{max-width:100%;max-height:calc(100svh - 160px);border-radius:12px;display:block}
+.lb figcaption{margin-top:12px;color:var(--mut);font-size:14px}
+.lb button{position:absolute;background:rgba(255,255,255,.1);color:#fff;border:1px solid var(--line);border-radius:50%;width:48px;height:48px;font-size:20px;cursor:pointer}
+.lb .x{top:14px;right:14px}.lb .pv{left:14px;top:50%}.lb .nx{right:14px;top:50%}
+
+/* brand film */
+.film{position:relative;margin-top:28px;border-radius:24px;overflow:hidden;aspect-ratio:16/9;background:#000;border:1px solid var(--line)}
+.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.film .ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(16px,3vw,30px);background:linear-gradient(0deg,rgba(11,18,56,.9),rgba(11,18,56,0) 55%);cursor:pointer;border:0;color:#fff;text-align:left;width:100%}
+.film .ov:focus-visible{outline:2px solid var(--lil);outline-offset:-4px}
+.film .pl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:clamp(64px,9vw,92px);height:clamp(64px,9vw,92px);border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;box-shadow:0 0 0 12px rgba(255,255,255,.18),0 20px 50px rgba(0,0,0,.5)}
+.film .ov b{font:400 clamp(26px,4.4vw,48px)/.95 Bogle,Geist;text-transform:uppercase;display:block}
+.film .ov small{display:block;font:500 13px Geist;letter-spacing:.2em;text-transform:uppercase;color:var(--lil);margin-bottom:8px}
+.film .ov span.ar{display:block;margin-top:8px;color:rgba(255,255,255,.8);font-size:clamp(14px,2vw,17px)}
+.film.on .ov{display:none}
+.film .pl{top:42%}
+@media(max-width:600px){.film{aspect-ratio:4/5}.film.on{aspect-ratio:16/9}.film video{object-position:50% 30%}}
+/* portfolio button */
+.pfbtn{display:flex;align-items:center;gap:14px;padding:10px 22px 10px 10px;min-height:64px;border-radius:999px;border:1px solid rgba(227,182,236,.55);background:rgba(11,18,56,.35);backdrop-filter:blur(12px);color:#fff;font:600 16px Geist;cursor:pointer;transition:transform .2s,border-color .2s}
+.pfbtn:hover,.pfbtn:focus-visible{transform:translateY(-2px);border-color:#fff;outline:none}
+.pfbtn .stk{display:flex}.pfbtn .stk img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid #0B1238;margin-left:-12px}.pfbtn .stk img:first-child{margin-left:0}
+.pfbtn small{display:block;font:500 13px Geist;color:var(--lil);margin-top:2px}
+/* clients */
+.cl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:28px}
+@media(max-width:760px){.cl{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+.cb{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#101A4C;color:#fff;padding:0;cursor:pointer;text-align:left;display:block;width:100%}
+.cb img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s;filter:saturate(.9)}
+.cb:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,18,56,0) 35%,rgba(11,18,56,.92) 100%)}
+.cb:hover img.bg{transform:scale(1.05)}.cb:focus-visible{outline:2px solid var(--lil);outline-offset:2px}
+.cb .nm{position:absolute;left:14px;right:14px;bottom:14px;z-index:1}
+.cb .nm b{display:block;font:400 clamp(20px,2.6vw,28px)/.95 Bogle,Geist;text-transform:uppercase}
+.cb .nm span{display:block;font:500 13px Readex;direction:rtl;text-align:left;color:var(--lil);margin-top:6px}
+.cb .nm em{display:block;font:500 11px Geist;font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-top:8px}
+.cb.type{background:linear-gradient(160deg,#0F3473,#374585 55%,#605697)}
+.cb.type .big{position:absolute;inset:0;display:grid;place-items:center;font:400 clamp(30px,4.6vw,52px)/.9 Bogle,Geist;text-transform:uppercase;text-align:center;padding:16px 16px 56px;opacity:.95}
+.cb.type .big i{display:block;font:500 clamp(16px,2.2vw,20px) Readex;font-style:normal;color:var(--lil);margin-top:10px;direction:rtl}
+.names{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;color:var(--mut);font:500 14px Geist;letter-spacing:.14em;text-transform:uppercase}
+/* zero */
+.zero{margin-top:28px;display:grid;grid-template-columns:1.1fr 1fr;gap:16px}
+@media(max-width:860px){.zero{grid-template-columns:minmax(0,1fr)}}
+.steps{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:6px 14px;padding:20px 22px;border-top:1px solid var(--line);align-items:baseline}
+.steps li:first-child{border-top:0}
+.steps .n{font:400 30px/1 Bogle,Geist;color:var(--orc)}
+.steps h3{font:400 26px/1 Bogle,Geist;text-transform:uppercase;margin:0}
+.steps p{grid-column:2;margin:0;color:var(--mut);font-size:15px}
+.steps .a{grid-column:2;font:500 15px Readex;direction:rtl;text-align:right;color:var(--lil)}
+.proof{position:relative;border-radius:20px;overflow:hidden;min-height:440px;background:#0B1238;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end}
+.proof video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.proof .in{position:relative;padding:24px;background:linear-gradient(0deg,#0B1238 20%,transparent)}
+.proof img{width:120px;border-radius:12px;display:block;margin-bottom:16px}
+.proof h3{font:400 34px/.95 Bogle,Geist;text-transform:uppercase;margin:0}
+.proof p{margin:10px 0 16px;color:var(--mut)}
+.zar{font:500 clamp(22px,3.4vw,34px)/1.5 Readex;direction:rtl;margin:18px 0 0;color:#fff}
+/* teaser */
+.teaser{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:26px}
+.teaser img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
+@media(max-width:760px){.teaser{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.bigopen{margin-top:16px;width:100%;min-height:76px;border-radius:20px;border:0;background:#fff;color:#0B1238;font:400 clamp(22px,3vw,30px) Bogle,Geist;text-transform:uppercase;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:14px}
+.bigopen:focus-visible{outline:2px solid var(--lil);outline-offset:3px}
+/* portfolio sheet */
+.pf{position:fixed;inset:0;z-index:40;background:#080E2E;overflow-y:auto;overscroll-behavior:contain;transform:translateY(100%);visibility:hidden;transition:transform .55s cubic-bezier(.2,.8,.2,1),visibility 0s .55s}
+.pf.on{transform:none;visibility:visible;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.pfh{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px max(5vw,18px);background:rgba(8,14,46,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.pfh .t{font:400 22px Bogle,Geist;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.pfx{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#fff;font-size:18px;cursor:pointer}
+.pfx:focus-visible{outline:2px solid var(--lil)}
+.tabs{display:flex;gap:6px;padding:16px max(5vw,18px) 0;max-width:1180px;margin:0 auto}
+.pfin{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px) 120px}
+.case{padding:34px 0;border-bottom:1px solid var(--line)}
+.case .top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.case h3{font:400 clamp(34px,6vw,60px)/.9 Bogle,Geist;text-transform:uppercase;margin:0}
+.case .arn{font:500 clamp(17px,2.4vw,22px)/1.5 Readex;direction:rtl;color:var(--lil);margin-top:8px}
+.case .what{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.case .what span{font:500 12px Geist;letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;border-radius:999px;border:1px solid var(--line);color:rgba(255,255,255,.8)}
+.case p.d{color:var(--mut);max-width:620px;margin:14px 0 0}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:20px;padding-bottom:6px;scrollbar-width:thin}
+.strip>*{flex:none;height:min(420px,62vh);border-radius:14px;scroll-snap-align:start;background:#14205A}
+.strip img,.strip video{height:100%;width:auto;display:block;border-radius:14px;object-fit:cover}
+.strip .logo-t{width:calc(min(420px,62vh)*.8);display:grid;place-items:center;background:#111D3F}
+.strip .logo-t img{height:auto;width:80%}
+.igl{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;background:#fff;color:#0B1238;text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}
+.igl:focus-visible{outline:2px solid var(--lil);outline-offset:3px}
+.more{padding:30px 0 0;color:var(--mut)}
+.more .names{margin-top:12px}
+#pfAll .wall{margin-top:20px}
+.pf .lb{z-index:60}
+.lgs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+@media(max-width:760px){.lgs{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.lg{border:0;padding:0;background:none;color:#fff;cursor:pointer;text-align:left;display:block;width:100%}
+.lg img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:20px;display:block;border:1px solid var(--line);transition:transform .35s,box-shadow .35s}
+.lg:hover img,.lg:focus-visible img{transform:translateY(-3px);box-shadow:0 18px 40px rgba(0,0,0,.45),0 0 0 2px rgba(227,182,236,.6)}
+.lg:focus-visible{outline:none}
+.lg span{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:10px;flex-wrap:wrap}
+.lg b{font:600 14px Geist}.lg i{font:500 12px Readex;font-style:normal;color:var(--lil);direction:rtl}
+.strip .logo-t{width:min(420px,62vh);border-radius:14px;overflow:hidden}.strip .logo-t img{width:100%;height:100%;object-fit:cover}
+.strip .rv{position:relative;border-radius:14px;overflow:hidden}
+.strip .rv video{height:100%;width:auto;aspect-ratio:9/16;object-fit:cover;background:#000}
+.strip .rv b{position:absolute;top:10px;left:10px;font:600 11px Geist;letter-spacing:.18em;padding:6px 10px;border-radius:999px;background:rgba(11,18,56,.7);pointer-events:none}
+.case .cl-logo{width:64px;height:64px;border-radius:16px;object-fit:cover;border:1px solid var(--line);margin-bottom:14px;display:block}
+.it .badge.r{background:#E3B6EC;color:#0B1238}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+</style></head><body>
+<header class="hero">
+<video autoplay muted loop playsinline preload="auto" poster="media/hero_poster.jpg"><source src="media/hero.mp4" type="video/mp4"></video>
+<div class="bar"><span><svg class="mk" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="181 252 1646 1479"><path fill="#FFFFFF" d="M221,292 L508,292 L1787,1691 L1453,1691 L1012,1183 L511,1686 L513,1458 L895,1067Z"/><path fill="#C59AD6" d="M1599,345 L1598,670 L1221,1041 L1194,1015 L1195,769Z"/></svg> MIVON_X</span><span class="live"><i></i>Ismailia · EG</span></div>
+<div class="wrap hin">
+<svg class="logo" role="img" aria-label="mivon_x — Digital Media Agency" xmlns="http://www.w3.org/2000/svg" viewBox="36.0 65.0 1224.8 296.8"><path fill="#FFFFFF" fill-rule="evenodd" d="M749.00,326.33 L749.00,349.33 L749.50,349.83 L875.33,349.83 L875.83,349.33 L875.83,326.33 L875.17,325.50 L749.50,325.50Z M324.33,136.33 L324.17,137.17 L325.00,139.33 L325.17,141.83 L326.00,143.83 L326.00,145.67 L326.83,147.83 L327.17,151.00 L328.00,153.00 L328.17,155.50 L329.00,157.67 L329.00,159.50 L330.00,162.17 L330.17,164.67 L331.00,166.67 L331.17,169.33 L331.83,170.67 L332.17,173.83 L333.00,175.83 L333.00,177.67 L334.00,180.50 L334.17,183.00 L335.00,185.00 L335.00,186.67 L336.00,189.67 L336.17,192.17 L337.00,194.17 L337.17,196.67 L338.00,198.67 L338.17,201.33 L339.00,203.33 L339.17,205.83 L340.00,207.83 L340.00,209.67 L341.00,212.50 L341.17,215.00 L342.00,217.00 L342.00,218.67 L343.00,221.67 L343.17,224.17 L344.00,226.17 L344.17,228.67 L345.00,230.67 L345.00,232.50 L346.00,235.33 L346.17,237.83 L347.00,239.83 L347.00,241.67 L348.00,244.50 L348.17,247.00 L349.00,249.00 L349.17,251.50 L350.00,253.50 L350.17,256.00 L351.00,258.00 L351.17,260.50 L352.00,262.67 L352.00,264.50 L353.00,267.17 L353.17,269.67 L354.00,271.83 L354.17,274.33 L355.00,276.33 L355.17,278.83 L356.00,280.83 L356.00,282.67 L356.83,284.83 L357.17,288.00 L358.00,290.50 L358.50,290.83 L413.67,290.67 L414.67,288.33 L414.83,285.67 L415.67,283.67 L415.83,281.17 L416.67,279.17 L416.83,276.67 L417.50,275.17 L417.83,272.17 L418.83,269.17 L418.83,267.50 L419.67,265.50 L419.83,263.00 L420.67,261.00 L420.83,258.50 L421.83,255.67 L421.83,253.83 L422.67,251.83 L422.83,249.33 L423.83,246.50 L423.83,244.67 L424.67,242.67 L425.00,239.50 L425.67,238.17 L425.83,235.67 L426.83,232.67 L426.83,231.00 L427.67,229.00 L427.83,226.50 L428.83,223.67 L428.83,221.83 L429.67,219.83 L430.00,216.67 L430.67,215.33 L430.83,212.67 L431.67,210.67 L431.83,208.17 L432.67,206.17 L432.83,203.67 L433.83,200.67 L433.83,199.00 L434.67,197.00 L434.83,194.50 L435.83,191.67 L435.83,189.83 L436.67,187.83 L436.83,185.33 L437.67,183.33 L437.83,180.67 L438.67,178.67 L438.83,176.17 L439.83,173.50 L439.83,171.67 L440.67,169.67 L440.83,167.00 L441.83,164.33 L441.83,162.50 L442.67,160.50 L442.83,157.83 L443.67,156.00 L443.83,153.33 L444.83,150.67 L444.83,148.67 L445.67,146.83 L445.83,144.17 L446.83,141.50 L446.83,139.67 L447.67,137.67 L447.67,136.50 L447.33,136.17 L407.33,136.17 L407.00,136.50 L406.00,140.17 L405.83,143.33 L405.17,145.00 L405.00,148.33 L404.17,150.83 L404.00,154.17 L403.17,156.67 L403.00,160.00 L402.00,163.50 L402.00,165.83 L401.00,169.33 L401.00,171.67 L400.00,175.17 L400.00,177.50 L399.00,181.00 L399.00,183.33 L398.17,186.00 L398.00,189.17 L397.00,192.83 L397.00,195.00 L396.00,198.50 L396.00,200.83 L395.00,204.33 L395.00,206.67 L394.00,210.17 L394.00,212.50 L393.17,215.17 L393.00,218.33 L392.17,221.00 L392.00,224.17 L391.00,227.83 L391.00,230.00 L390.00,233.50 L390.00,235.83 L389.00,239.33 L389.00,241.67 L388.00,245.17 L388.00,247.50 L387.00,251.33 L387.00,253.83 L386.33,254.67 L385.67,253.67 L384.83,250.83 L384.83,248.50 L384.00,245.83 L383.67,241.83 L383.00,240.17 L382.83,237.17 L381.83,233.67 L381.83,231.33 L380.83,228.00 L380.83,225.83 L379.83,222.17 L379.67,219.00 L378.83,216.50 L378.83,214.17 L377.83,210.67 L377.67,207.50 L376.83,205.00 L376.67,201.83 L375.83,199.33 L375.83,197.00 L374.83,193.50 L374.83,191.17 L373.83,187.83 L373.83,185.50 L372.83,182.17 L372.83,179.83 L371.83,176.33 L371.67,173.17 L370.83,170.67 L370.83,168.33 L369.83,165.00 L369.83,162.67 L368.83,159.17 L368.67,156.00 L367.83,153.50 L367.83,151.17 L366.83,147.67 L366.83,145.33 L365.83,142.00 L365.67,138.67 L364.50,136.17Z M263.67,136.17 L263.00,137.33 L263.00,290.33 L263.50,290.83 L305.33,290.67 L305.67,290.17 L305.50,137.00 L304.67,136.17Z M709.33,139.17 L707.33,138.00 L706.33,137.83 L705.33,137.00 L704.33,136.83 L703.33,136.00 L700.50,135.00 L698.00,134.83 L696.67,134.17 L686.83,133.00 L675.17,133.00 L669.00,134.00 L665.67,134.17 L663.83,135.00 L662.17,135.17 L660.83,136.00 L659.50,136.17 L655.33,138.33 L651.33,141.17 L649.67,143.00 L648.50,143.33 L648.17,142.83 L648.33,137.33 L648.17,136.67 L647.50,136.17 L610.17,136.33 L609.83,289.67 L610.17,290.67 L651.33,290.83 L652.00,290.33 L652.00,168.67 L653.00,166.50 L654.33,164.83 L655.67,163.83 L658.00,163.33 L676.00,163.33 L678.17,163.83 L680.67,166.17 L682.00,169.17 L682.00,290.50 L682.50,290.83 L723.33,290.83 L724.00,290.33 L724.00,174.33 L723.67,165.33 L722.83,162.83 L722.83,161.00 L721.83,158.00 L721.83,156.67 L719.83,152.83 L718.67,149.50 L714.67,144.17Z M481.17,139.17 L476.17,143.67 L475.83,144.50 L473.17,147.50 L471.17,151.00 L471.00,152.17 L469.17,155.67 L468.17,158.67 L468.00,161.50 L467.00,164.33 L467.00,169.67 L466.33,175.50 L466.33,252.17 L467.00,257.67 L467.00,262.50 L468.00,265.33 L468.00,266.83 L469.00,270.00 L469.00,271.33 L470.00,272.83 L470.17,274.00 L471.00,275.00 L471.17,276.17 L472.17,278.17 L476.00,283.33 L478.33,285.50 L482.83,288.67 L488.83,291.67 L491.17,292.00 L493.33,292.83 L495.17,292.83 L498.67,293.67 L505.50,294.00 L541.67,294.00 L550.00,293.50 L558.33,291.67 L559.33,290.83 L560.33,290.67 L561.33,289.83 L564.33,288.67 L567.17,286.83 L569.50,284.83 L572.83,281.17 L575.67,277.00 L576.83,273.67 L577.67,272.50 L579.83,264.00 L580.83,254.00 L580.83,173.17 L579.83,162.83 L578.83,159.83 L578.83,157.83 L577.67,154.83 L576.83,153.67 L576.67,152.50 L575.83,151.33 L575.67,150.17 L574.67,148.33 L572.67,146.17 L571.00,143.67 L566.00,139.33 L558.00,135.17 L555.33,135.00 L552.50,134.00 L543.50,133.00 L503.67,133.00 L493.83,134.17 L492.00,135.00 L489.33,135.17Z M514.50,159.33 L532.50,159.33 L535.17,160.00 L536.83,161.17 L538.00,163.00 L538.50,166.17 L538.50,260.33 L538.00,263.83 L537.17,265.17 L535.17,267.00 L533.00,267.50 L514.17,267.50 L512.17,267.00 L510.83,266.00 L508.83,263.00 L508.83,164.17 L510.67,161.00 L512.17,159.83Z M48.17,136.33 L47.83,290.33 L48.17,290.67 L89.33,290.83 L90.00,290.33 L90.00,168.50 L90.83,166.67 L92.33,164.83 L93.67,163.83 L96.00,163.33 L110.00,163.33 L112.33,163.83 L115.00,166.33 L116.00,168.17 L116.17,290.67 L157.50,290.83 L158.33,290.33 L158.17,170.83 L158.33,168.67 L159.83,165.50 L161.67,164.00 L164.17,163.33 L178.33,163.33 L180.83,164.00 L184.00,167.50 L184.00,290.17 L184.67,290.83 L225.67,290.83 L226.50,290.50 L226.50,174.17 L225.83,169.00 L225.83,164.17 L224.83,161.17 L224.67,158.50 L223.83,156.83 L223.67,155.50 L222.83,154.33 L222.67,153.17 L221.83,152.00 L221.83,151.33 L219.67,147.50 L215.33,142.17 L213.33,140.83 L211.67,139.17 L204.00,135.33 L201.00,135.00 L198.17,134.00 L189.33,133.00 L178.50,133.17 L176.50,133.83 L173.17,134.00 L171.00,134.83 L168.50,135.17 L160.17,139.17 L155.33,143.17 L152.83,146.67 L151.67,147.33 L151.00,147.00 L148.50,143.50 L143.33,139.00 L141.33,138.00 L140.67,138.00 L139.17,137.00 L138.50,137.00 L137.50,136.17 L136.00,136.00 L133.67,135.00 L132.50,135.00 L130.83,134.17 L128.17,134.00 L126.00,133.17 L113.00,133.00 L107.00,134.00 L103.67,134.17 L95.17,137.17 L89.33,141.17 L87.67,143.00 L86.50,143.50 L86.17,143.17 L86.17,136.83 L85.50,136.17Z M277.00,78.17 L276.00,78.83 L274.50,79.17 L273.50,80.00 L272.50,80.17 L268.33,83.17 L265.33,86.67 L263.00,90.50 L261.00,96.50 L261.17,104.50 L262.00,106.33 L262.17,108.17 L265.00,113.33 L267.50,116.17 L271.50,119.67 L273.17,120.67 L274.50,121.00 L275.50,121.83 L276.50,121.83 L278.50,122.83 L286.00,123.17 L290.00,122.83 L292.17,121.83 L293.67,121.67 L294.33,121.00 L297.17,119.67 L299.67,117.67 L302.83,114.17 L305.67,109.67 L305.83,107.83 L306.83,105.50 L307.17,101.50 L306.83,95.17 L305.83,93.00 L305.67,91.33 L303.50,87.33 L300.83,84.17 L297.33,81.00 L294.00,79.17 L291.50,78.17 L285.83,77.00 L281.50,77.17 L278.83,78.00Z M1233.50,237.83 L1233.17,238.17 L1233.17,238.67 L1234.83,241.00 L1237.00,245.33 L1237.83,246.33 L1238.17,247.33 L1238.83,248.00 L1239.33,249.33 L1239.83,249.83 L1240.00,256.50 L1240.33,256.83 L1241.67,256.83 L1242.00,256.50 L1242.00,250.67 L1248.17,239.67 L1248.83,239.00 L1248.83,238.00 L1248.17,237.83 L1247.33,238.67 L1245.83,241.67 L1245.17,242.33 L1244.83,243.33 L1243.17,245.83 L1242.83,246.83 L1241.67,248.17 L1241.17,248.17 L1240.00,246.50 L1239.83,245.67 L1239.00,244.67 L1236.67,240.17 L1236.00,239.50 L1235.67,238.50 L1234.67,237.83Z M1197.67,238.00 L1197.17,238.67 L1197.17,256.33 L1198.00,256.83 L1198.50,256.67 L1198.83,256.17 L1198.67,242.00 L1199.17,241.50 L1199.50,241.50 L1208.67,254.00 L1210.17,256.50 L1210.67,256.83 L1212.50,256.67 L1212.83,239.17 L1212.67,238.33 L1212.33,238.00 L1211.67,238.00 L1211.17,238.50 L1211.33,252.33 L1210.83,253.00 L1210.50,253.00 L1210.00,252.67 L1208.83,250.67 L1204.00,244.33 L1203.67,243.50 L1201.83,241.33 L1199.83,238.33 L1199.17,237.83Z M1182.00,238.00 L1181.50,238.83 L1181.67,256.50 L1182.17,256.83 L1184.33,257.00 L1194.83,256.83 L1195.17,256.50 L1195.00,256.00 L1194.17,255.67 L1184.50,255.83 L1183.83,255.33 L1183.67,254.33 L1183.67,248.67 L1184.17,247.83 L1190.17,247.83 L1191.17,247.67 L1191.50,247.33 L1191.50,246.83 L1191.17,246.50 L1184.50,246.50 L1183.83,245.83 L1183.83,239.50 L1184.50,239.00 L1194.33,239.00 L1194.67,238.67 L1194.67,238.17 L1194.33,237.83Z M1149.33,237.83 L1148.00,240.00 L1147.83,241.00 L1147.00,242.33 L1145.83,245.83 L1145.17,246.67 L1144.83,248.00 L1144.00,249.50 L1143.83,250.50 L1143.17,251.50 L1142.83,252.83 L1142.00,254.17 L1141.83,255.17 L1141.17,256.50 L1141.50,256.83 L1142.50,256.83 L1142.83,256.50 L1143.00,255.67 L1143.83,254.17 L1144.00,253.17 L1144.33,252.50 L1145.00,252.00 L1153.50,251.83 L1154.33,252.00 L1154.83,252.50 L1155.17,254.00 L1155.83,254.83 L1156.17,256.33 L1156.83,256.83 L1158.50,256.83 L1158.83,256.33 L1158.67,255.83 L1158.17,255.33 L1157.67,253.67 L1157.00,252.83 L1156.83,251.67 L1156.00,250.33 L1155.67,248.83 L1155.00,248.00 L1154.67,246.50 L1154.00,245.67 L1153.67,244.17 L1151.83,240.50 L1151.67,239.50 L1150.50,237.83Z M1149.50,240.83 L1150.17,241.50 L1150.83,242.83 L1151.17,244.33 L1152.83,247.67 L1153.00,248.67 L1153.67,249.83 L1153.67,250.33 L1153.33,250.67 L1146.50,250.83 L1145.67,250.33 L1146.17,248.00 L1147.83,244.67 L1148.83,241.50Z M1224.50,237.17 L1221.33,238.00 L1219.50,239.17 L1217.33,241.50 L1216.00,243.83 L1215.67,246.50 L1216.00,250.83 L1216.83,252.00 L1217.33,253.33 L1219.50,255.67 L1221.83,256.83 L1224.83,257.33 L1227.50,257.33 L1229.33,256.83 L1230.33,256.00 L1231.00,255.83 L1233.00,254.00 L1233.17,253.33 L1232.83,253.00 L1232.17,253.00 L1230.50,254.83 L1229.83,255.00 L1228.67,255.83 L1226.33,256.17 L1223.33,256.00 L1221.33,254.83 L1219.00,252.33 L1218.67,251.00 L1217.83,249.33 L1217.83,245.33 L1218.83,242.67 L1220.00,241.00 L1222.17,239.00 L1224.83,238.50 L1229.00,239.00 L1232.33,241.67 L1232.67,241.67 L1232.83,241.17 L1232.50,240.50 L1231.00,239.00 L1230.17,238.67 L1229.50,238.00 L1226.33,237.17Z M1165.50,238.00 L1163.67,239.33 L1162.00,241.00 L1161.17,242.17 L1160.00,244.83 L1160.00,250.00 L1161.17,252.67 L1163.67,255.50 L1166.00,256.83 L1168.17,257.00 L1169.00,257.33 L1172.50,257.00 L1174.00,256.50 L1176.17,255.00 L1176.83,255.50 L1177.00,256.67 L1177.67,256.83 L1178.00,256.33 L1177.83,247.17 L1177.50,246.83 L1170.67,246.83 L1170.33,247.17 L1170.33,247.67 L1170.67,248.00 L1174.83,248.00 L1175.83,248.67 L1175.83,253.50 L1174.50,254.83 L1173.50,255.17 L1172.67,255.83 L1167.00,255.83 L1164.83,254.17 L1163.00,251.83 L1162.00,248.67 L1162.17,245.33 L1163.17,242.50 L1165.50,239.67 L1167.17,238.83 L1170.33,238.50 L1173.17,239.00 L1174.50,239.83 L1176.50,241.67 L1176.83,241.33 L1176.83,240.50 L1175.33,239.00 L1172.67,237.67 L1170.67,237.17 L1168.67,237.17Z M1227.33,211.83 L1226.00,214.00 L1225.83,215.00 L1225.00,216.33 L1223.83,219.83 L1223.17,220.67 L1222.67,222.50 L1222.00,223.50 L1221.83,224.50 L1221.17,225.50 L1220.83,226.83 L1220.00,228.17 L1219.83,229.17 L1219.17,230.50 L1219.50,230.83 L1220.50,230.83 L1220.83,230.50 L1221.00,229.67 L1221.83,228.17 L1222.00,227.17 L1222.33,226.50 L1223.00,226.00 L1231.50,225.83 L1232.33,226.00 L1232.83,226.50 L1233.00,227.50 L1233.83,228.83 L1234.17,230.33 L1234.83,230.83 L1236.50,230.83 L1236.83,230.33 L1236.67,229.83 L1236.17,229.33 L1235.67,227.67 L1235.00,226.83 L1234.83,225.67 L1234.00,224.33 L1233.67,222.83 L1233.00,222.00 L1232.67,220.50 L1232.00,219.67 L1231.67,218.17 L1229.83,214.50 L1229.67,213.50 L1228.50,211.83Z M1227.50,214.83 L1228.17,215.50 L1228.83,216.83 L1229.17,218.33 L1230.83,221.67 L1231.00,222.67 L1231.67,223.83 L1231.67,224.33 L1231.33,224.67 L1224.50,224.83 L1223.67,224.33 L1224.00,222.33 L1225.83,218.67 L1226.83,215.50Z M1215.33,211.83 L1214.83,212.67 L1214.83,230.17 L1215.00,230.67 L1216.00,231.00 L1216.83,230.50 L1216.83,212.17 L1216.50,211.83Z M1196.50,211.83 L1196.00,212.33 L1196.17,230.67 L1199.00,231.00 L1203.33,230.83 L1207.33,229.50 L1208.33,228.83 L1210.67,226.33 L1211.00,225.00 L1211.67,224.00 L1211.83,219.50 L1210.67,216.50 L1208.67,214.17 L1205.17,212.17 L1203.17,211.83Z M1199.33,213.00 L1201.50,213.00 L1205.67,214.00 L1208.50,216.83 L1209.67,219.67 L1209.83,221.67 L1208.83,225.50 L1206.50,228.00 L1205.17,228.83 L1202.50,229.67 L1199.33,229.83 L1198.67,229.67 L1198.17,229.17 L1198.17,213.67 L1198.67,213.17Z M1180.50,211.83 L1180.00,212.33 L1180.17,230.67 L1183.00,231.00 L1193.50,230.83 L1193.67,230.00 L1193.33,229.83 L1182.67,229.67 L1182.17,229.17 L1182.00,222.67 L1182.67,221.83 L1189.17,221.83 L1189.83,221.33 L1189.50,220.50 L1183.17,220.50 L1182.50,220.17 L1182.00,219.17 L1182.17,213.67 L1182.67,213.17 L1183.33,213.00 L1192.67,213.00 L1193.00,212.67 L1193.00,212.17 L1192.67,211.83Z M1155.67,212.33 L1155.50,230.17 L1156.00,230.83 L1156.83,230.67 L1157.00,230.17 L1156.83,216.17 L1157.50,215.50 L1163.00,224.50 L1163.83,225.50 L1164.00,226.17 L1165.33,227.83 L1166.83,226.17 L1168.00,224.00 L1168.83,223.00 L1169.00,222.33 L1171.67,218.50 L1172.83,216.17 L1173.50,215.50 L1174.00,216.00 L1174.00,230.50 L1175.00,231.00 L1176.00,230.50 L1176.00,212.33 L1175.50,211.83 L1174.17,212.00 L1173.00,213.50 L1172.83,214.17 L1171.00,216.67 L1170.67,217.67 L1170.00,218.33 L1169.00,220.33 L1168.00,221.50 L1166.83,223.83 L1166.33,224.33 L1165.50,224.33 L1165.00,223.83 L1163.67,221.33 L1163.00,220.67 L1161.67,218.17 L1161.00,217.50 L1160.67,216.50 L1160.00,215.83 L1157.67,212.00 L1156.33,211.83Z M1231.50,184.83 L1231.00,185.33 L1231.17,203.67 L1234.00,204.00 L1243.67,203.83 L1243.83,203.17 L1243.17,202.67 L1234.33,202.83 L1233.67,202.67 L1233.17,202.17 L1233.17,185.50 L1232.50,184.83Z M1219.50,184.83 L1219.00,185.17 L1218.83,185.83 L1218.00,187.00 L1217.83,188.00 L1217.00,189.33 L1215.83,192.83 L1215.00,194.17 L1214.83,195.17 L1214.00,196.50 L1213.83,197.50 L1213.17,198.50 L1212.83,199.83 L1212.00,201.17 L1211.83,202.17 L1211.17,203.50 L1211.50,203.83 L1212.50,203.83 L1212.83,203.50 L1213.00,202.67 L1213.83,201.17 L1214.00,200.17 L1214.33,199.50 L1215.00,199.00 L1223.50,198.83 L1224.33,199.00 L1224.83,199.50 L1225.00,200.50 L1225.83,201.83 L1226.17,203.33 L1226.83,203.83 L1228.50,203.83 L1228.67,202.83 L1228.00,202.17 L1227.67,200.67 L1227.00,199.83 L1226.83,198.67 L1226.00,197.33 L1225.83,196.33 L1224.00,192.67 L1222.83,189.17 L1222.00,188.00 L1221.67,186.50 L1220.50,184.83Z M1219.33,187.83 L1220.00,188.17 L1220.83,189.83 L1221.00,190.83 L1221.83,192.17 L1222.00,193.33 L1222.83,194.67 L1223.00,195.67 L1223.67,196.83 L1223.67,197.33 L1223.00,197.83 L1216.33,197.83 L1215.50,197.17 L1216.00,195.33 L1216.83,194.00 L1217.00,193.00 L1217.83,191.67 L1218.17,190.17Z M1198.33,184.83 L1197.83,185.33 L1198.33,186.00 L1203.50,186.00 L1204.33,186.50 L1204.50,203.50 L1205.00,203.83 L1206.17,203.83 L1206.67,203.33 L1206.67,186.67 L1207.50,186.00 L1212.67,186.00 L1213.00,185.67 L1213.00,185.17 L1212.67,184.83Z M1194.33,184.83 L1193.83,185.67 L1193.83,203.17 L1194.00,203.67 L1195.00,204.00 L1195.83,203.50 L1195.83,185.17 L1195.50,184.83Z M1167.50,184.83 L1167.00,185.33 L1167.00,203.33 L1167.33,203.83 L1168.67,203.83 L1169.17,203.33 L1169.17,185.50 L1168.50,184.83Z M1149.00,185.00 L1148.67,185.33 L1148.67,203.50 L1149.17,203.83 L1153.83,204.00 L1156.00,203.83 L1159.50,202.67 L1162.50,200.17 L1163.67,198.33 L1164.33,195.50 L1164.33,193.33 L1163.67,190.50 L1163.17,190.00 L1162.67,188.83 L1161.17,187.17 L1158.00,185.33 L1155.33,184.83Z M1151.50,186.00 L1154.17,186.00 L1157.17,186.67 L1159.33,187.83 L1160.83,189.50 L1162.00,191.83 L1162.00,196.67 L1160.83,199.17 L1158.00,201.67 L1155.17,202.67 L1151.50,202.83 L1150.83,202.33 L1150.67,187.50 L1150.83,186.50Z M1176.33,186.00 L1173.17,189.50 L1172.17,192.33 L1172.17,196.50 L1172.83,197.83 L1173.00,198.83 L1174.00,200.50 L1176.33,202.83 L1178.33,203.83 L1180.50,204.00 L1181.50,204.33 L1185.67,203.83 L1187.17,203.00 L1188.33,201.83 L1189.00,202.33 L1189.17,203.67 L1189.67,203.67 L1190.00,203.33 L1190.00,194.33 L1189.50,193.83 L1183.17,193.83 L1182.67,194.17 L1182.67,194.67 L1183.17,195.00 L1187.33,195.00 L1188.00,195.67 L1188.00,200.50 L1187.00,201.67 L1184.33,203.00 L1181.67,203.17 L1179.17,202.83 L1177.67,201.67 L1175.83,199.67 L1175.00,198.33 L1174.33,195.50 L1174.33,193.33 L1175.00,190.17 L1176.83,187.50 L1178.17,186.33 L1179.33,185.83 L1180.33,185.83 L1181.17,185.50 L1182.83,185.50 L1185.83,186.17 L1188.33,188.33 L1189.00,188.17 L1188.83,187.33 L1186.33,185.17 L1182.83,184.17 L1181.00,184.17 L1179.17,184.83 L1177.83,185.00Z M1194.83,153.17 L1194.50,153.50 L1194.67,164.33 L1195.50,164.67 L1196.00,164.17 L1196.00,156.83 L1196.50,156.33 L1197.83,159.17 L1198.00,160.67 L1198.67,161.83 L1199.00,163.67 L1199.83,164.67 L1200.83,164.50 L1201.50,163.50 L1202.00,161.17 L1202.67,159.83 L1203.00,157.67 L1203.67,157.33 L1204.17,158.00 L1204.17,164.17 L1204.67,164.67 L1205.50,164.67 L1205.83,164.17 L1205.83,153.33 L1205.50,153.00 L1203.33,153.00 L1203.00,153.33 L1202.83,154.50 L1202.00,156.17 L1201.83,157.67 L1201.17,159.00 L1200.83,161.00 L1200.17,161.33 L1198.83,158.33 L1198.83,157.50 L1197.83,155.17 L1197.67,153.67 L1196.83,153.00Z M1192.67,153.00 L1184.17,153.00 L1183.83,153.33 L1183.83,154.17 L1184.33,154.67 L1186.50,154.67 L1187.50,155.50 L1187.33,163.17 L1187.50,164.17 L1188.00,164.67 L1188.67,164.67 L1189.17,164.00 L1189.17,155.33 L1190.17,154.67 L1192.50,154.67 L1192.83,154.17Z"/><g transform="translate(888,129) scale(0.12791) translate(-221,-292)"><path fill="#FFFFFF" d="M221,292 L508,292 L1787,1691 L1453,1691 L1012,1183 L511,1686 L513,1458 L895,1067Z"/><path fill="#C59AD6" d="M1599,345 L1598,670 L1221,1041 L1194,1015 L1195,769Z"/></g></svg>
+<h1>Let’s build what’s next</h1>
+<p class="tag">Photography, film, brand identity, web and marketing — one studio for everything your brand needs to be seen</p>
+<p class="tag ar">تصوير · مونتاج · هوية بصرية · مواقع · ماركتينج</p>
+<div class="cta">
+<a class="wa" href="https://wa.me/201274025294?text=SHOOT%20%E2%80%94%20I%27d%20like%20to%20start%20a%20project" target="_blank" rel="noopener"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></span><span><b>Chat on WhatsApp</b><small>+20 127 402 5294</small></span></a>
+<button class="pfbtn" data-open="clients"><span class="stk"><img src="media/l_mithaq.jpg" alt=""><img src="media/l_speedprime.jpg" alt=""><img src="media/l_anfasak.jpg" alt=""><img src="media/l_hassan.jpg" alt=""></span><span>Open portfolio<small>Brands · reels · logos</small></span></button>
+</div>
+<nav class="links" aria-label="mivon_x links">
+<a class="ln" href="https://www.instagram.com/mivon_x/" target="_blank" rel="noopener"><div class="row"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="#fff"/></svg><span class="ar2">↗</span></div><div><b>Instagram</b><small>@mivon_x · DM “SHOOT”</small></div></a>
+<a class="ln" href="https://www.tiktok.com/@mivon_x" target="_blank" rel="noopener"><div class="row"><svg viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.2 4.4 5 4.6"/></svg><span class="ar2">↗</span></div><div><b>TikTok</b><small>@mivon_x</small></div></a>
+<a class="ln" href="#portfolio" data-open="clients"><div class="row"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 15l5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.5"/></svg><span class="ar2">↓</span></div><div><b>Portfolio</b><small>Every brand we’ve worked with</small></div></a>
+<a class="ln" href="https://maps.app.goo.gl/q3kVAFL9gA4rLMVM7" target="_blank" rel="noopener"><div class="row"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="ar2">↗</span></div><div><b>Location</b><small>Ismailia · Google Maps</small></div></a>
+</nav>
+</div></header>
+<main class="wrap">
+<section id="film"><p class="kick">Brand film</p><h2>Meet<br>mivon_x</h2>
+<div class="film" id="filmBox"><video id="filmV" src="media/brandfilm.mp4" poster="media/brandfilm_p.jpg" playsinline preload="metadata"></video>
+<button class="ov" aria-label="Play the mivon_x brand film"><span class="pl"><svg width="28" height="28" viewBox="0 0 24 24" fill="#0B1238"><path d="M7 4l13 8-13 8z"/></svg></span><small>35 sec · sound on</small><b>Everything we do in one film</b><span class="ar">كل اللي بنقدّمه… في فيلم واحد</span></button></div></section>
+<section id="clients"><div class="sh"><div><p class="kick">Clients</p><h2>Brands that<br>trust the lens</h2></div><button class="pfbtn" data-open="clients"><span class="stk"><img src="media/l_mithaq.jpg" alt=""><img src="media/l_speedprime.jpg" alt=""><img src="media/l_anfasak.jpg" alt=""><img src="media/l_hassan.jpg" alt=""></span><span>Open portfolio<small>Tap any brand</small></span></button></div>
+<div class="lgs"><button class="lg" data-open="mithaq"><img src="media/l_mithaq.jpg" alt="Mithaq logo"><span><b>Mithaq</b><i>ميثاق للمحاماة</i></span></button><button class="lg" data-open="tahawy"><img src="media/l_tahawy.jpg" alt="Ahmed El-Tahawy logo"><span><b>Ahmed El-Tahawy</b><i>المحامي أحمد الطحاوي</i></span></button><button class="lg" data-open="speedprime"><img src="media/l_speedprime.jpg" alt="Speed Prime logo"><span><b>Speed Prime</b><i>سبيد برايم</i></span></button><button class="lg" data-open="speeddelivery"><img src="media/l_speeddelivery.jpg" alt="Speed Delivery logo"><span><b>Speed Delivery</b><i>سبيد دليفري</i></span></button><button class="lg" data-open="anfasak"><img src="media/l_anfasak.jpg" alt="Anfasak Otour logo"><span><b>Anfasak Otour</b><i>أنفاسك عطور</i></span></button><button class="lg" data-open="hassan"><img src="media/l_hassan.jpg" alt="Hassan Waleed logo"><span><b>Hassan Waleed</b><i>حسن وليد · باربر</i></span></button><button class="lg" data-open="elegance"><img src="media/l_elegance.jpg" alt="Élégance Moderne logo"><span><b>Élégance Moderne</b><i>إليجانس مودرن</i></span></button><button class="lg" data-open="fxengin"><img src="media/l_fxengin.jpg" alt="FXENGIN logo"><span><b>FXENGIN</b><i>فوركس إنجنير</i></span></button></div></section>
+<section id="zero"><p class="kick">Brands from zero</p><h2>From a name<br>to a brand</h2>
+<p class="zar">من الاسم والفكرة… لهوية كاملة… لإعلان الافتتاح… لصفحات سوشيال بمستوى البراندات العالمية</p>
+<div class="zero">
+<ol class="steps">
+<li><span class="n">01</span><h3>Name & idea</h3><p>We find the name, the story and the promise behind it</p><div class="a">نختار الاسم والفكرة اللي وراه</div></li>
+<li><span class="n">02</span><h3>Logo & identity</h3><p>Logo, colours, type and a full brand book</p><div class="a">لوجو وألوان وخطوط ودليل هوية كامل</div></li>
+<li><span class="n">03</span><h3>Photo & film</h3><p>Product shoots, reels and cinematic brand films</p><div class="a">تصوير منتجات وريلز وأفلام سينمائية</div></li>
+<li><span class="n">04</span><h3>Launch ad</h3><p>An opening campaign so the brand starts loud</p><div class="a">إعلان افتتاح يخلّي البراند يتشاف من أول يوم</div></li>
+<li><span class="n">05</span><h3>Global-level social</h3><p>Instagram, TikTok and Facebook built like the world’s best brands</p><div class="a">صفحات سوشيال بمستوى البراندات العالمية</div></li>
+</ol>
+<div class="proof"><video autoplay muted loop playsinline preload="metadata" poster="media/c_mithaq_outro.jpg"><source src="media/c_mithaq_film.mp4" type="video/mp4"></video>
+<div class="in"><img src="media/c_mithaq_logo.png" alt="Mithaq logo designed by mivon_x"><p class="kick">Case · Mithaq law firm</p><h3>Just a name<br>Now a brand</h3><p>Logo, identity and a cinematic ad film for Mithaq Law & Legal Consultancy</p><button class="igl" data-open="mithaq">See the case →</button></div></div>
+</div></section>
+<section id="services"><p class="kick">What we do</p><h2>One studio<br>Every service</h2>
+<div class="svc">
+<div class="sv"><h3>Photography</h3><p>Products, fashion, food, lifestyle and real estate — lit and styled to sell</p><div class="a">تصوير منتجات وفاشون وأكل وعقارات</div></div>
+<div class="sv"><h3>Video & editing</h3><p>Reels, ads and brand films — shot, cut and colour-graded in-house</p><div class="a">ريلز وإعلانات ومونتاج احترافي</div></div>
+<div class="sv"><h3>Brand identity</h3><p>Logo, colours, type and a full guideline your team can use every day</p><div class="a">لوجو وهوية بصرية كاملة</div></div>
+<div class="sv"><h3>Graphic design</h3><p>Social media posts, campaigns, packaging and print</p><div class="a">سوشيال ميديا وحملات وتغليف</div></div>
+<div class="sv"><h3>Web & IT</h3><p>Fast, beautiful websites and a dedicated IT team behind them</p><div class="a">مواقع ويب وفريق IT</div></div>
+<div class="sv"><h3>Marketing</h3><p>Strategy, content plans and ads that turn views into clients</p><div class="a">خطة محتوى وإعلانات بتجيب عملاء</div></div>
+</div></section>
+<section id="location"><p class="kick">Find us</p><h2>Based in Ismailia<br>Shooting everywhere</h2>
+<div class="loc">
+<a class="map" href="https://maps.app.goo.gl/q3kVAFL9gA4rLMVM7" target="_blank" rel="noopener" aria-label="Open mivon_x location in Google Maps">
+<svg viewBox="0 0 600 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="340" fill="#0F1A4A"/><path d="M-20 250 C120 230 200 280 330 250 S520 200 640 230 L640 360 L-20 360Z" fill="#1A2C6E"/><path d="M-20 262 C120 242 200 292 330 262 S520 212 640 242" stroke="#2C4290" stroke-width="2" fill="none"/><g stroke="#24357A" stroke-width="10" fill="none" stroke-linecap="round"><path d="M40 -10 L120 360"/><path d="M-10 90 L640 60"/><path d="M260 -10 L300 240"/><path d="M-10 170 L640 150"/><path d="M450 -10 L420 230"/></g><g stroke="#1B2A66" stroke-width="4" fill="none"><path d="M180 -10 L200 240"/><path d="M-10 30 L640 10"/><path d="M360 -10 L380 240"/><path d="M540 -10 L530 230"/><path d="M-10 125 L640 105"/><path d="M-10 210 L640 195"/></g><circle cx="348" cy="156" r="70" fill="url(#g)"/><defs><radialGradient id="g"><stop offset="0" stop-color="#B278BB" stop-opacity=".45"/><stop offset="1" stop-color="#B278BB" stop-opacity="0"/></radialGradient></defs></svg>
+<div class="pin"><b>mivon_x studio</b><i></i></div></a>
+<div class="lcard"><div><p class="kick">Studio</p><h3>Ismailia, Egypt</h3><p style="color:var(--mut);margin:12px 0 0">We come to you anywhere in Egypt — on location or in studio · book ahead on WhatsApp</p></div><a class="btn" href="https://maps.app.goo.gl/q3kVAFL9gA4rLMVM7" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>
+</div></section>
+<section id="contact"><div class="contact"><p class="kick" style="color:#fff">Start a project</p><h2>Your brand<br>is next</h2>
+<a class="num" href="https://wa.me/201274025294?text=SHOOT" target="_blank" rel="noopener">+20 127 402 5294</a>
+<p class="ar">ابعتلنا «SHOOT» على الواتساب أو في الدايركت ونبدأ مع براندك النهارده</p>
+<div class="cta"><a class="wa" href="https://wa.me/201274025294?text=SHOOT" target="_blank" rel="noopener"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2z"/></svg></span><span><b>WhatsApp us</b><small>Replies within the day</small></span></a><a class="ghost" href="https://ig.me/m/mivon_x" target="_blank" rel="noopener">DM on Instagram ↗</a></div></div></section>
+<footer><span>© 2026 mivon_x · Digital Media Agency</span><span>Ismailia · Egypt</span></footer>
+</main>
+<a class="float" href="https://wa.me/201274025294?text=SHOOT" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+<div class="pf" id="pf" role="dialog" aria-modal="true" aria-label="mivon_x portfolio">
+<div class="pfh"><span class="t"><svg class="mk" aria-hidden="true" viewBox="181 252 1646 1479"><path fill="#fff" d="M221,292 L508,292 L1787,1691 L1453,1691 L1012,1183 L511,1686 L513,1458 L895,1067Z"/><path fill="#C59AD6" d="M1599,345 L1598,670 L1221,1041 L1194,1015 L1195,769Z"/></svg>Portfolio</span><button class="pfx" aria-label="Close portfolio">✕</button></div>
+<div class="tabs chips" role="group" aria-label="Portfolio view"><button class="chip" data-v="clients" aria-pressed="true">Brands</button><button class="chip" data-v="all" aria-pressed="false">All work</button></div>
+<div class="pfin"><div id="pfClients"></div><div id="pfAll" hidden><div class="chips" role="group" aria-label="Filter work" style="margin-top:20px"><button class="chip" data-f="all" aria-pressed="true">All</button><button class="chip" data-f="photo" aria-pressed="false">Photography</button><button class="chip" data-f="film" aria-pressed="false">Film & reels</button><button class="chip" data-f="design" aria-pressed="false">Design & brand</button><button class="chip" data-f="ai" aria-pressed="false">AI</button></div><div class="wall" id="wall"></div></div></div>
+</div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Work viewer"><button class="x" aria-label="Close">✕</button><button class="pv" aria-label="Previous">‹</button><figure id="lbf"></figure><button class="nx" aria-label="Next">›</button></div>
+<script>{
+const W=[{"k": "showreel", "c": "film", "t": "Showreel — AI brand film", "type": "video", "src": "showreel.mp4", "p": "showreel_poster.jpg"}, {"k": "r_mithaq", "src": "r_mithaq.mp4", "p": "c_mithaq_shot.jpg", "c": "film", "t": "Mithaq · 4K ad film", "type": "video"}, {"k": "r_tahawy", "src": "r_tahawy.mp4", "p": "c_tahawy.jpg", "c": "film", "t": "Ahmed El-Tahawy · legal reel", "type": "video"}, {"k": "c_wedding", "c": "film", "t": "Ali & Kholoud · wedding film", "type": "img"}, {"k": "p_cafe", "c": "photo", "t": "Lifestyle portrait · café", "type": "img"}, {"k": "r_elegance", "src": "r_elegance.mp4", "p": "c_elegance.jpg", "c": "film", "t": "Élégance Moderne · reel", "type": "video"}, {"k": "r_adidas", "src": "r_adidas.mp4", "p": "r_adidas_p.jpg", "c": "film", "t": "Adidas brand breakdown · reel", "type": "video"}, {"k": "v_a14", "c": "film", "t": "Perfume commercial · AI film", "type": "img"}, {"k": "d_sites1", "c": "design", "t": "Carousel design · free tools", "type": "img"}, {"k": "p_orange", "c": "photo", "t": "Street fashion", "type": "img"}, {"k": "ai_panther", "c": "ai", "t": "Brand mascot · AI art", "type": "img"}, {"k": "v_a23", "c": "film", "t": "Cinematic set · AI film", "type": "img"}, {"k": "d_gta1", "c": "design", "t": "Campaign · “The Director”", "type": "img"}, {"k": "c_hassan", "c": "film", "t": "Hassan Waleed · vlog day", "type": "img"}, {"k": "c_tulip", "c": "photo", "t": "Tulip hotel · birthday couple", "type": "img"}, {"k": "c_em1", "c": "design", "t": "Élégance Moderne · campaign design", "type": "img"}, {"k": "c_ramadan", "c": "film", "t": "Ramadan · cinematic reel", "type": "img"}, {"k": "p_denim", "c": "photo", "t": "Behind the lens", "type": "img"}, {"k": "bb_03_Primary_Logo", "c": "design", "t": "Brand identity · mivon_x", "type": "img"}, {"k": "ai_neon", "c": "ai", "t": "Neon city · AI art", "type": "img"}, {"k": "p_white", "c": "photo", "t": "Content creator shoot", "type": "img"}, {"k": "d_reelcover", "c": "design", "t": "Reel cover · AI ad", "type": "img"}, {"k": "v_b5", "c": "film", "t": "Sunset scene · AI film", "type": "img"}, {"k": "p_laptop", "c": "photo", "t": "Product & mood", "type": "img"}, {"k": "d_adicover", "c": "design", "t": "Brand case study cover", "type": "img"}, {"k": "c_mithaq_outro", "c": "film", "t": "Mithaq · film outro", "type": "img"}, {"k": "c_shots", "c": "photo", "t": "Shots by mivon_x · travel", "type": "img"}, {"k": "c_em2", "c": "design", "t": "Élégance Moderne · men’s edit", "type": "img"}, {"k": "c_brandreel", "c": "design", "t": "mivon_x · brand reel", "type": "img"}, {"k": "ai_sunset", "c": "ai", "t": "Illustrated portrait · AI art", "type": "img"}, {"k": "p_wall", "c": "photo", "t": "Outdoor portrait", "type": "img"}, {"k": "bb_08_Color_Palette", "c": "design", "t": "Colour system · brand book", "type": "img"}, {"k": "d_gta2", "c": "design", "t": "Campaign · “Cinematic Video”", "type": "img"}, {"k": "v_cam", "c": "film", "t": "“Your brand is next” · AI ad", "type": "img"}, {"k": "d_sites10", "c": "design", "t": "Call-to-action slide", "type": "img"}];
+const C=[{"id": "mithaq", "n": "Mithaq", "ar": "ميثاق للمحاماة والاستشارات القانونية", "what": ["Name to identity", "Logo", "4K ad film", "Social"], "d": "A new law firm with just a name — we built the logo, the full visual identity and a cinematic 4K ad film to launch it", "m": [["logo", "l_mithaq.jpg"], ["reel", "r_mithaq.mp4", "c_mithaq_shot.jpg", "AD FILM"], ["img", "c_mithaq_outro.jpg"]], "ig": "https://www.instagram.com/reel/DeW9yeGt2aM/"}, {"id": "tahawy", "n": "Ahmed El-Tahawy", "ar": "المحامي أحمد الطحاوي", "what": ["Content strategy", "Legal reels", "Filming & editing"], "d": "Cinematic legal-awareness reels that turn complex law into stories people share", "m": [["logo", "l_tahawy.jpg"], ["reel", "r_tahawy.mp4", "c_tahawy.jpg", "REEL"]], "ig": "https://www.instagram.com/reel/Df71p8MRQ-d/"}, {"id": "speedprime", "n": "Speed Prime", "ar": "سبيد برايم · تأجير سيارات فاخرة", "what": ["Luxury car rental"], "d": "", "m": [["logo", "l_speedprime.jpg"]], "ig": ""}, {"id": "speeddelivery", "n": "Speed Delivery", "ar": "سبيد دليفري", "what": ["Delivery"], "d": "", "m": [["logo", "l_speeddelivery.jpg"]], "ig": ""}, {"id": "anfasak", "n": "Anfasak Otour", "ar": "أنفاسك عطور", "what": ["Perfumes"], "d": "", "m": [["logo", "l_anfasak.jpg"]], "ig": ""}, {"id": "hassan", "n": "Hassan Waleed", "ar": "حسن وليد · باربر", "what": ["Vlog", "Anniversary film", "Reels"], "d": "A vlog day for the Hassan & Walid barbershop anniversary — behind the scenes of a real success story", "m": [["logo", "l_hassan.jpg"], ["img", "c_hassan.jpg"]], "ig": "https://www.instagram.com/reel/DP6L6HZjF4K/"}, {"id": "elegance", "n": "Élégance Moderne", "ar": "إليجانس مودرن · إكسسوارات", "what": ["Fashion shoot", "Reel", "Campaign design"], "d": "Styling, shooting and the campaign carousel for an accessories brand — shades, watches, chains", "m": [["logo", "l_elegance.jpg"], ["reel", "r_elegance.mp4", "c_elegance.jpg", "REEL"], ["img", "c_em1.jpg"], ["img", "c_em2.jpg"], ["img", "c_em3.jpg"]], "ig": "https://www.instagram.com/reel/DO_VJiLjFSt/"}, {"id": "fxengin", "n": "FXENGIN", "ar": "Forex Engineer", "what": ["Forex education"], "d": "", "m": [["logo", "l_fxengin.jpg"]], "ig": ""}, {"id": "tulip", "n": "Tulip Hotel", "ar": "عيد ميلاد · فيلم كابل", "what": ["Event film", "Photography"], "d": "A birthday surprise at Tulip hotel, filmed as a cinematic love story", "m": [["img", "c_tulip.jpg"]], "ig": "https://www.instagram.com/reel/DSYFPfAjabD/"}, {"id": "wedding", "n": "Ali & Kholoud", "ar": "فرح علي وخلود", "what": ["Wedding film"], "d": "Full wedding coverage with a cinematic edit", "m": [["img", "c_wedding.jpg"]], "ig": "https://www.instagram.com/reel/DPJRZuaDPU5/"}, {"id": "mivon", "n": "mivon_x originals", "ar": "من إنتاجنا", "what": ["Brand analysis reel", "AI ad film"], "d": "Our own productions — brand breakdowns, AI commercials and the studio showreel", "m": [["reel", "r_adidas.mp4", "r_adidas_p.jpg", "REEL"], ["reel", "showreel.mp4", "showreel_poster.jpg", "AI FILM"], ["img", "c_ramadan.jpg"]], "ig": "https://www.instagram.com/mivon_x/"}];
+const lab={photo:'PHOTO',film:'FILM',design:'DESIGN',ai:'AI'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pf=document.getElementById('pf'),pc=document.getElementById('pfClients'),pa=document.getElementById('pfAll');
+pc.innerHTML=C.map(c=>`<article class="case" id="case-${c.id}"><div class="top"><div><h3>${esc(c.n)}</h3><div class="arn">${esc(c.ar)}</div><div class="what">${c.what.map(w=>`<span>${esc(w)}</span>`).join('')}</div></div>${c.ig?`<a class="igl" href="${c.ig}" target="_blank" rel="noopener">Watch on Instagram ↗</a>`:''}</div>${c.d?`<p class="d">${esc(c.d)}</p>`:''}<div class="strip">${c.m.map(m=>m[0]==='logo'?`<div class="logo-t"><img src="media/${m[1]}" alt="${esc(c.n)} logo"></div>`:m[0]==='reel'?`<div class="rv"><video src="media/${m[1]}" poster="media/${m[2]}" controls playsinline preload="none"></video><b>${m[3]}</b></div>`:`<img src="media/${m[1]}" alt="${esc(c.n)}" loading="lazy">`).join('')}</div></article>`).join('')
+ ;
+const wall=document.getElementById('wall');
+wall.innerHTML=W.map((w,i)=>w.type==='video'
+?`<button class="it" data-c="${w.c}" data-i="${i}" aria-label="Play ${esc(w.t)}"><img src="media/${w.p}" alt="${esc(w.t)}" loading="lazy"><span class="badge r">${w.k==='showreel'?'SHOWREEL':'REEL'}</span><span class="play"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="#0B1238"><path d="M7 4l13 8-13 8z"/></svg></span></span><span class="cap">${esc(w.t)}</span></button>`
+:`<button class="it" data-c="${w.c}" data-i="${i}" aria-label="Open ${esc(w.t)}"><img src="media/${w.k}.jpg" alt="${esc(w.t)}" loading="lazy"><span class="badge">${lab[w.c]}</span><span class="cap">${esc(w.t)}</span></button>`).join('');
+const tabs=[...pf.querySelectorAll('[data-v]')];
+function view(v){tabs.forEach(t=>t.setAttribute('aria-pressed',t.dataset.v===v));pc.hidden=v!=='clients';pa.hidden=v!=='all'}
+tabs.forEach(t=>t.addEventListener('click',()=>{view(t.dataset.v);pf.scrollTo({top:0})}));
+let opener=null;
+function openPf(k,instant){view(k==='all'?'all':'clients');pf.classList.add('on');document.body.style.overflow='hidden';history.replaceState(null,'','#portfolio');
+ const el=k&&k!=='all'&&k!=='clients'?document.getElementById('case-'+k):null;
+ pf.scrollTo({top:0});if(el)setTimeout(()=>pf.scrollTo({top:el.offsetTop-70,behavior:instant?'auto':'smooth'}),instant?0:420);
+ pf.querySelector('.pfx').focus({preventScroll:true})}
+function closePf(){pf.querySelectorAll('video').forEach(v=>v.pause());pf.classList.remove('on');document.body.style.overflow='';history.replaceState(null,'',location.pathname);if(opener)opener.focus({preventScroll:true})}
+document.addEventListener('play',e=>{if(e.target.controls)document.querySelectorAll('video[controls]').forEach(v=>{if(v!==e.target)v.pause()})},true);
+const fb=document.getElementById('filmBox'),fv=document.getElementById('filmV');fb.querySelector('.ov').addEventListener('click',()=>{fb.classList.add('on');fv.controls=true;fv.play()});
+window.__pf={open:openPf,close:closePf,view};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(!b)return;e.preventDefault();opener=b;openPf(b.dataset.open)});
+pf.querySelector('.pfx').addEventListener('click',closePf);
+if(location.hash==='#portfolio')openPf('clients',true);
+const chips=[...pa.querySelectorAll('[data-f]')];
+chips.forEach(b=>b.addEventListener('click',()=>{chips.forEach(c=>c.setAttribute('aria-pressed',c===b));const f=b.dataset.f;wall.querySelectorAll('.it').forEach(it=>it.hidden=!(f==='all'||it.dataset.c===f))}));
+const lb=document.getElementById('lb'),fig=document.getElementById('lbf');let cur=0;
+const vis=()=>[...wall.querySelectorAll('.it:not([hidden])')].map(e=>+e.dataset.i);
+function show(i){cur=i;const w=W[i];fig.innerHTML=(w.type==='video'?`<video src="media/${w.src}" controls autoplay playsinline poster="media/${w.p}"></video>`:`<img src="media/${w.k}.jpg" alt="${esc(w.t)}">`)+`<figcaption>${esc(w.t)}</figcaption>`;lb.classList.add('on')}
+function close(){lb.classList.remove('on');fig.innerHTML=''}
+function step(d){const v=vis();const k=v.indexOf(cur);show(v[(k+d+v.length)%v.length])}
+wall.addEventListener('click',e=>{const it=e.target.closest('.it');if(it)show(+it.dataset.i)});
+lb.querySelector('.x').addEventListener('click',close);lb.querySelector('.pv').addEventListener('click',()=>step(-1));lb.querySelector('.nx').addEventListener('click',()=>step(1));
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(lb.classList.contains('on')){if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);return}if(pf.classList.contains('on')&&e.key==='Escape')closePf()});
+}</script>
+</body></html>
